@@ -1,0 +1,41 @@
+# Refactorización de Código -- Eliminación de Antipatrones
+
+Este proyecto contiene la refactorización completa de un código inicial
+que presentaba varios **antipatrones de diseño** descritos en el
+documento de antipatrones.
+
+## Antipatrones Encontrados
+
+### 1. Magic Numbers
+
+Numerosos valores numéricos "mágicos" sin significado explícito fueron
+encontrados, dificultando la comprensión y el mantenimiento del código.
+
+**✔ Solución:** Reemplazo por constantes con nombres descriptivos.
+
+------------------------------------------------------------------------
+
+### 2. Duplicated Code
+
+Los métodos `shipCostDomestic()` y `shipCostInternational()` duplicaban
+la lógica de cálculo de costos.
+
+**✔ Solución:** Implementación de un método genérico `shipCost()` para
+centralizar la lógica.
+
+------------------------------------------------------------------------
+
+### 3. God Object
+
+La clase `GlobalManager` tenía demasiadas responsabilidades, violando el
+principio de responsabilidad única.
+
+**✔ Solución:** División en clases especializadas (`UserService`,
+`DiscountService`, `ShippingService`, `App`, `User`).
+
+------------------------------------------------------------------------
+
+## Equipo de trabajo
+
+-   **Kaleth Molina Diaz** - 20232020096\
+-   **Nelson David Molina Ramos** - 20222020121
